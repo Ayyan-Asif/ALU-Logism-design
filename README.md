@@ -12,5 +12,4 @@ This project is a 4-bit Arithmetic Logic Unit (ALU) designed using Logisim.
 2. Install Logisim / Logisim-Evolution
 3. Open the file in Logisim
 
-## Screenshots
-(Attach circuit images here)
+
